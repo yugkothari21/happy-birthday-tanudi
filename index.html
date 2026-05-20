@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Didi 💖</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #ffe6f2, #fff0f7, #ffd6eb);
+      color: #5a2a46;
+      overflow-x: hidden;
+    }
+
+    .floating {
+      position: fixed;
+      font-size: 2rem;
+      opacity: 0.15;
+      animation: float 12s infinite linear;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+      }
+
+      100% {
+        transform: translateY(-120vh) rotate(360deg);
+      }
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      position: relative;
+    }
+
+    .hero-content {
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(12px);
+      padding: 3rem;
+      border-radius: 30px;
+      max-width: 850px;
+      box-shadow: 0 10px 40px rgba(255, 105, 180, 0.2);
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 5rem;
+      color: #ff4f9a;
+    }
+
+    .hero h2 {
+      margin-top: 1rem;
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      line-height: 1.5;
+    }
+
+    .hero p {
+      margin-top: 1.5rem;
+      line-height: 1.9;
+      font-size: 1.1rem;
+    }
+
+    .swift-line {
+      margin-top: 2rem;
+      color: #d14b90;
+      font-style: italic;
+      font-weight: 500;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 1rem 2rem;
+      background: #ff4f9a;
+      color: white;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: 0.3s ease;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: #e73d86;
+    }
+
+    .section {
+      padding: 5rem 8%;
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 3rem;
+      color: #ff4f9a;
+      margin-bottom: 3rem;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .memory-card {
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(255, 105, 180, 0.15);
+      transition: 0.4s ease;
+    }
+
+    .memory-card:hover {
+      transform: translateY(-8px) scale(1.02);
+    }
+
+    .memory-card img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+    }
+
+    .memory-card p {
+      padding: 1rem;
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    .notes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .note {
+      background: white;
+      padding: 2rem;
+      border-radius: 24px;
+      line-height: 1.9;
+      box-shadow: 0 8px 25px rgba(255, 105, 180, 0.15);
+    }
+
+    .quote-box {
+      background: linear-gradient(135deg, #ffb6d9, #ffd6ea);
+      margin-top: 2rem;
+      padding: 2rem;
+      border-radius: 24px;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(255, 105, 180, 0.15);
+    }
+
+    .quote-box h3 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 5rem 2rem;
+    }
+
+    .footer h2 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3rem;
+      color: #ff4f9a;
+    }
+
+    .footer p {
+      margin-top: 1rem;
+      font-size: 1.1rem;
+    }
+
+    @media(max-width:768px) {
+      .hero h1 {
+        font-size: 3.5rem;
+      }
+
+      .hero h2 {
+        font-size: 1.5rem;
+      }
+
+      .hero-content {
+        padding: 2rem;
+      }
+
+      .section-title {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="floating" style="left:10%; animation-duration:14s;">🌸</div>
+  <div class="floating" style="left:25%; animation-duration:18s;">💖</div>
+  <div class="floating" style="left:40%; animation-duration:12s;">🌷</div>
+  <div class="floating" style="left:60%; animation-duration:16s;">✨</div>
+  <div class="floating" style="left:80%; animation-duration:20s;">🩷</div>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Happy Birthday Didi 💕</h1>
+
+      <h2>
+        To my forever best friend,
+        favorite human,
+        and the prettiest soul ever.
+      </h2>
+
+      <p>
+        From childhood chaos to mirror selfies,
+        festival outfits, random fights,
+        secret jokes, and endless laughter —
+        every memory with you feels magical.
+      </p>
+
+      <p>
+        You genuinely make life brighter.
+        You’re like a mix of Lorelai Gilmore,
+        Monica Geller, Pam Beesly,
+        and Taylor Swift lyrics at 2am.
+      </p>
+
+      <p class="swift-line">
+        “Please don’t ever become a stranger
+        whose laugh I could recognize anywhere.” 💌
+      </p>
+
+      <a href="#memories" class="btn">
+        Scroll Through Our Story ✨
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="memories">
+    <h2 class="section-title">
+      Our Favorite Memories 🌸
+    </h2>
+
+    <div class="memory-grid">
+
+      <div class="memory-card">
+        <img src="memory_1.jpeg" alt="">
+        <p>Traditional outfits + matching smiles = core memory 💖</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="memory_2.jpeg" alt="">
+        <p>Certified mirror selfie legends since forever 📸</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="memory_3.jpeg" alt="">
+        <p>Looking iconic without even trying ✨</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="memory_4.jpeg" alt="">
+        <p>Still the same duo, just taller and more dramatic 😂</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="memory_5.jpeg" alt="">
+        <p>Tiny us. Maximum chaos. Unlimited cuteness 🥹</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="memory_6.jpeg" alt="">
+        <p>The beginning of our sibling storyline 💕</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="memory_7.jpeg" alt="">
+        <p>Smiles brighter than Diwali lights ✨</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="memory_8.jpeg" alt="">
+        <p>Rory & Lorelai energy honestly ☕</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="memory_9.jpeg" alt="">
+        <p>The OG hug that started everything 🤍</p>
+      </div>
+
+      <div class="memory-card">
+        <img src="memory_10.jpeg" alt="">
+        <p>Best sibling duo ever and it's not even close 🌷</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Letters For You 💌</h2>
+
+    <div class="notes">
+
+      <div class="note">
+        <h3>My Safe Place 🌷</h3>
+        <p>
+          Thank you for always being there for me.
+          Whether I need advice, comfort,
+          or someone to laugh at my dumb jokes,
+          you somehow always know exactly what to say.
+        </p>
+      </div>
+
+      <div class="note">
+        <h3>Main Character Energy ✨</h3>
+        <p>
+          ☕ Gilmore Girls coziness <br>
+          😂 The Office chaos <br>
+          🛋️ Friends comfort
+        </p>
+      </div>
+
+      <div class="note">
+        <h3>Taylor Swift Department 🩷</h3>
+        <p>
+          Lover for the warmth <br>
+          Folklore for the memories <br>
+          Fearless for every phase we survived together
+        </p>
+      </div>
+
+    </div>
+
+    <div class="quote-box">
+      <h3>Favorite Sibling Truth 💖</h3>
+      <p>
+        “I’d rather be annoying with you forever
+        than normal with anyone else.”
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Birthday Wishes 🌷</h2>
+
+    <div class="note">
+      <p>
+        I hope this year brings you happiness,
+        success, peace, confidence,
+        beautiful memories,
+        and all the love you deserve.
+      </p>
+
+      <br>
+
+      <p>
+        No matter how old we get,
+        I’ll always be the younger sibling
+        secretly trying to be as cool as you.
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <h2>Love you forever, Didi 💕</h2>
+    <p>Happy Birthday to the best sister ever 🌸</p>
+  </footer>
+
+</body>
+</html>
